@@ -1,0 +1,726 @@
+{
+  "count": 71,
+  "total_bytes": 442944,
+  "max_err": 0.00757,
+  "mots": [
+    {
+      "name": "sq1_normal_jab",
+      "pl00_slot": 55,
+      "priority": "P0",
+      "frames": 22,
+      "flags": 0,
+      "bytes": 3904,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00276
+    },
+    {
+      "name": "sq2_normal_straight",
+      "pl00_slot": 32,
+      "priority": "P0",
+      "frames": 24,
+      "flags": 0,
+      "bytes": 4160,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00345
+    },
+    {
+      "name": "sq3_normal_hook",
+      "pl00_slot": 59,
+      "priority": "P0",
+      "frames": 28,
+      "flags": 0,
+      "bytes": 4288,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00349
+    },
+    {
+      "name": "sq4_normal_uppercut",
+      "pl00_slot": 251,
+      "priority": "P0",
+      "frames": 30,
+      "flags": 0,
+      "bytes": 5184,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00347
+    },
+    {
+      "name": "sq5_short_consecutive",
+      "pl00_slot": 535,
+      "priority": "P0",
+      "frames": 40,
+      "flags": 0,
+      "bytes": 5760,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00392
+    },
+    {
+      "name": "sq6_slightly_serious",
+      "pl00_slot": 380,
+      "priority": "P0",
+      "frames": 36,
+      "flags": 0,
+      "bytes": 4736,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00386
+    },
+    {
+      "name": "tri_serious_headbutt",
+      "pl00_slot": 36,
+      "priority": "P0",
+      "frames": 30,
+      "flags": 0,
+      "bytes": 3776,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00352
+    },
+    {
+      "name": "x_plain_wall_kick",
+      "pl00_slot": 67,
+      "priority": "P0",
+      "frames": 28,
+      "flags": 0,
+      "bytes": 4608,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00339
+    },
+    {
+      "name": "dn_sq_low_uppercut",
+      "pl00_slot": 40,
+      "priority": "P0",
+      "frames": 34,
+      "flags": 0,
+      "bytes": 5120,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00422
+    },
+    {
+      "name": "dn_tri_charged_punch",
+      "pl00_slot": 44,
+      "priority": "P0",
+      "frames": 46,
+      "flags": 0,
+      "bytes": 4992,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00458
+    },
+    {
+      "name": "dn_x_low_chop",
+      "pl00_slot": 348,
+      "priority": "P0",
+      "frames": 34,
+      "flags": 0,
+      "bytes": 4736,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00314
+    },
+    {
+      "name": "up_tri_meteor_hammer",
+      "pl00_slot": 0,
+      "priority": "P0",
+      "frames": 32,
+      "flags": 0,
+      "bytes": 4480,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00592
+    },
+    {
+      "name": "up_x_palm_cannon",
+      "pl00_slot": 0,
+      "priority": "P0",
+      "frames": 28,
+      "flags": 0,
+      "bytes": 4736,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00349
+    },
+    {
+      "name": "dash_sq_523",
+      "pl00_slot": 523,
+      "priority": "P1",
+      "frames": 38,
+      "flags": 0,
+      "bytes": 5184,
+      "tracks": 83,
+      "roundtrip_max_err": 0.00411
+    },
+    {
+      "name": "dash_tri_390",
+      "pl00_slot": 390,
+      "priority": "P1",
+      "frames": 52,
+      "flags": 0,
+      "bytes": 5248,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00436
+    },
+    {
+      "name": "dash_x_525",
+      "pl00_slot": 525,
+      "priority": "P1",
+      "frames": 33,
+      "flags": 0,
+      "bytes": 4672,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00333
+    },
+    {
+      "name": "open_o_113",
+      "pl00_slot": 113,
+      "priority": "P0",
+      "frames": 59,
+      "flags": 0,
+      "bytes": 5184,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00358
+    },
+    {
+      "name": "dn_o_104",
+      "pl00_slot": 104,
+      "priority": "P0",
+      "frames": 75,
+      "flags": 0,
+      "bytes": 5888,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00584
+    },
+    {
+      "name": "stomp_119",
+      "pl00_slot": 119,
+      "priority": "P0",
+      "frames": 23,
+      "flags": 0,
+      "bytes": 3136,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00281
+    },
+    {
+      "name": "stomp_121",
+      "pl00_slot": 121,
+      "priority": "P0",
+      "frames": 21,
+      "flags": 1,
+      "bytes": 3456,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00265
+    },
+    {
+      "name": "stomp_128",
+      "pl00_slot": 128,
+      "priority": "P0",
+      "frames": 32,
+      "flags": 0,
+      "bytes": 3456,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00277
+    },
+    {
+      "name": "dodge_slip_r_13",
+      "pl00_slot": 13,
+      "priority": "P0",
+      "frames": 16,
+      "flags": 0,
+      "bytes": 2944,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00258
+    },
+    {
+      "name": "dodge_slip_l_15",
+      "pl00_slot": 15,
+      "priority": "P0",
+      "frames": 16,
+      "flags": 0,
+      "bytes": 2944,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00265
+    },
+    {
+      "name": "dodge_duck_17",
+      "pl00_slot": 17,
+      "priority": "P0",
+      "frames": 16,
+      "flags": 0,
+      "bytes": 2816,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00529
+    },
+    {
+      "name": "dodge_back_19",
+      "pl00_slot": 19,
+      "priority": "P0",
+      "frames": 22,
+      "flags": 0,
+      "bytes": 3328,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00511
+    },
+    {
+      "name": "unleash_on_3",
+      "pl00_slot": 3,
+      "priority": "P2",
+      "frames": 90,
+      "flags": 0,
+      "bytes": 6144,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00294
+    },
+    {
+      "name": "unleash_off_5",
+      "pl00_slot": 5,
+      "priority": "P2",
+      "frames": 49,
+      "flags": 0,
+      "bytes": 2304,
+      "tracks": 78,
+      "roundtrip_max_err": 0.00297
+    },
+    {
+      "name": "idle_09",
+      "pl00_slot": 9,
+      "priority": "P0",
+      "frames": 61,
+      "flags": 1,
+      "bytes": 2368,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00253
+    },
+    {
+      "name": "idle_208",
+      "pl00_slot": 208,
+      "priority": "P0",
+      "frames": 61,
+      "flags": 1,
+      "bytes": 2368,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00232
+    },
+    {
+      "name": "idle_11",
+      "pl00_slot": 11,
+      "priority": "P0",
+      "frames": 65,
+      "flags": 1,
+      "bytes": 2944,
+      "tracks": 85,
+      "roundtrip_max_err": 0.0043
+    },
+    {
+      "name": "walk_21",
+      "pl00_slot": 21,
+      "priority": "P0",
+      "frames": 57,
+      "flags": 1,
+      "bytes": 7168,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00708
+    },
+    {
+      "name": "walk_210",
+      "pl00_slot": 210,
+      "priority": "P0",
+      "frames": 57,
+      "flags": 1,
+      "bytes": 7168,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00708
+    },
+    {
+      "name": "walk_back_23",
+      "pl00_slot": 23,
+      "priority": "P0",
+      "frames": 43,
+      "flags": 1,
+      "bytes": 6144,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00497
+    },
+    {
+      "name": "walk_back_212",
+      "pl00_slot": 212,
+      "priority": "P0",
+      "frames": 43,
+      "flags": 1,
+      "bytes": 6144,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00497
+    },
+    {
+      "name": "run_25",
+      "pl00_slot": 25,
+      "priority": "P0",
+      "frames": 14,
+      "flags": 1,
+      "bytes": 4096,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00497
+    },
+    {
+      "name": "run_unl_428",
+      "pl00_slot": 428,
+      "priority": "P0",
+      "frames": 14,
+      "flags": 1,
+      "bytes": 4096,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00497
+    },
+    {
+      "name": "flinch_79",
+      "pl00_slot": 79,
+      "priority": "P0",
+      "frames": 12,
+      "flags": 0,
+      "bytes": 2304,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00287
+    },
+    {
+      "name": "flinch_310",
+      "pl00_slot": 310,
+      "priority": "P0",
+      "frames": 14,
+      "flags": 0,
+      "bytes": 2688,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00325
+    },
+    {
+      "name": "flinch_312",
+      "pl00_slot": 312,
+      "priority": "P0",
+      "frames": 14,
+      "flags": 0,
+      "bytes": 2752,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00274
+    },
+    {
+      "name": "stun_294",
+      "pl00_slot": 294,
+      "priority": "P0",
+      "frames": 82,
+      "flags": 1,
+      "bytes": 1984,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00331
+    },
+    {
+      "name": "kd_81",
+      "pl00_slot": 81,
+      "priority": "P0",
+      "frames": 74,
+      "flags": 0,
+      "bytes": 18688,
+      "tracks": 86,
+      "roundtrip_max_err": 0.00662
+    },
+    {
+      "name": "kd_83",
+      "pl00_slot": 83,
+      "priority": "P0",
+      "frames": 79,
+      "flags": 0,
+      "bytes": 18240,
+      "tracks": 86,
+      "roundtrip_max_err": 0.00658
+    },
+    {
+      "name": "getup_85",
+      "pl00_slot": 85,
+      "priority": "P0",
+      "frames": 49,
+      "flags": 0,
+      "bytes": 14528,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00573
+    },
+    {
+      "name": "getup_88",
+      "pl00_slot": 88,
+      "priority": "P0",
+      "frames": 59,
+      "flags": 0,
+      "bytes": 15552,
+      "tracks": 83,
+      "roundtrip_max_err": 0.00644
+    },
+    {
+      "name": "ko_90",
+      "pl00_slot": 90,
+      "priority": "P0",
+      "frames": 141,
+      "flags": 0,
+      "bytes": 3904,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00458
+    },
+    {
+      "name": "taunt_139",
+      "pl00_slot": 139,
+      "priority": "P0",
+      "frames": 59,
+      "flags": 0,
+      "bytes": 2240,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00343
+    },
+    {
+      "name": "rl_52_normal_upper",
+      "pl00_slot": 52,
+      "priority": "P1",
+      "frames": 60,
+      "flags": 2,
+      "bytes": 8128,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00394
+    },
+    {
+      "name": "rl_49_serious_headbutt",
+      "pl00_slot": 49,
+      "priority": "P1",
+      "frames": 94,
+      "flags": 2,
+      "bytes": 6784,
+      "tracks": 85,
+      "roundtrip_max_err": 0.0049
+    },
+    {
+      "name": "rl_102_table_flip",
+      "pl00_slot": 102,
+      "priority": "P1",
+      "frames": 161,
+      "flags": 2,
+      "bytes": 10304,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00715
+    },
+    {
+      "name": "rl_388_serious_side_hops",
+      "pl00_slot": 388,
+      "priority": "P1",
+      "frames": 223,
+      "flags": 2,
+      "bytes": 10944,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00757
+    },
+    {
+      "name": "rl_111_serious_flip",
+      "pl00_slot": 111,
+      "priority": "P1",
+      "frames": 121,
+      "flags": 2,
+      "bytes": 8576,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00553
+    },
+    {
+      "name": "rl_130_serious_stomp",
+      "pl00_slot": 130,
+      "priority": "P1",
+      "frames": 96,
+      "flags": 2,
+      "bytes": 9344,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00533
+    },
+    {
+      "name": "rl_7_serious_punch",
+      "pl00_slot": 7,
+      "priority": "P1",
+      "frames": 176,
+      "flags": 2,
+      "bytes": 9088,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00569
+    },
+    {
+      "name": "rl_539_rock_flick",
+      "pl00_slot": 539,
+      "priority": "P1",
+      "frames": 273,
+      "flags": 2,
+      "bytes": 12160,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00535
+    },
+    {
+      "name": "rl_133_casual_slap",
+      "pl00_slot": 133,
+      "priority": "P1",
+      "frames": 54,
+      "flags": 2,
+      "bytes": 4928,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00587
+    },
+    {
+      "name": "rl_175_consecutive_punch",
+      "pl00_slot": 175,
+      "priority": "P1",
+      "frames": 241,
+      "flags": 2,
+      "bytes": 20864,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00529
+    },
+    {
+      "name": "rl_296_air_pressure",
+      "pl00_slot": 296,
+      "priority": "P1",
+      "frames": 71,
+      "flags": 2,
+      "bytes": 5248,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00465
+    },
+    {
+      "name": "rl_275_serious_sneeze",
+      "pl00_slot": 275,
+      "priority": "P1",
+      "frames": 104,
+      "flags": 2,
+      "bytes": 6272,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00388
+    },
+    {
+      "name": "rl_196_moon_jump",
+      "pl00_slot": 196,
+      "priority": "P1",
+      "frames": 52,
+      "flags": 2,
+      "bytes": 7872,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00485
+    },
+    {
+      "name": "rl_507_hero_slap",
+      "pl00_slot": 507,
+      "priority": "P1",
+      "frames": 121,
+      "flags": 2,
+      "bytes": 8704,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00612
+    },
+    {
+      "name": "rl_509_serious_slap",
+      "pl00_slot": 509,
+      "priority": "P1",
+      "frames": 104,
+      "flags": 2,
+      "bytes": 8448,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00574
+    },
+    {
+      "name": "rl_517_hero_chop",
+      "pl00_slot": 517,
+      "priority": "P1",
+      "frames": 141,
+      "flags": 2,
+      "bytes": 9280,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00547
+    },
+    {
+      "name": "rl_519_hero_tackle",
+      "pl00_slot": 519,
+      "priority": "P1",
+      "frames": 141,
+      "flags": 2,
+      "bytes": 8704,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00568
+    },
+    {
+      "name": "rl_521_serious_spin",
+      "pl00_slot": 521,
+      "priority": "P1",
+      "frames": 67,
+      "flags": 2,
+      "bytes": 7360,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00382
+    },
+    {
+      "name": "rl_386_normal_punch",
+      "pl00_slot": 386,
+      "priority": "P1",
+      "frames": 100,
+      "flags": 2,
+      "bytes": 4800,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00472
+    },
+    {
+      "name": "rl_553_cape_whip",
+      "pl00_slot": 553,
+      "priority": "P1",
+      "frames": 103,
+      "flags": 2,
+      "bytes": 6336,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00458
+    },
+    {
+      "name": "rl_27_serious_focus",
+      "pl00_slot": 27,
+      "priority": "P1",
+      "frames": 45,
+      "flags": 2,
+      "bytes": 4480,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00451
+    },
+    {
+      "name": "rl_164_100_pushups",
+      "pl00_slot": 164,
+      "priority": "P1",
+      "frames": 59,
+      "flags": 2,
+      "bytes": 6400,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00391
+    },
+    {
+      "name": "rl_135_deadpan_up",
+      "pl00_slot": 135,
+      "priority": "P1",
+      "frames": 41,
+      "flags": 2,
+      "bytes": 2240,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00532
+    },
+    {
+      "name": "rl_223_deadpan_ok",
+      "pl00_slot": 223,
+      "priority": "P1",
+      "frames": 55,
+      "flags": 2,
+      "bytes": 3584,
+      "tracks": 86,
+      "roundtrip_max_err": 0.00504
+    },
+    {
+      "name": "rl_384_missed_sale",
+      "pl00_slot": 384,
+      "priority": "P1",
+      "frames": 188,
+      "flags": 2,
+      "bytes": 9536,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00488
+    },
+    {
+      "name": "dodge_weave_158",
+      "pl00_slot": 158,
+      "priority": "P0",
+      "frames": 15,
+      "flags": 0,
+      "bytes": 2752,
+      "tracks": 84
+    }
+  ]
+}

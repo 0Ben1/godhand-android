@@ -1,0 +1,15 @@
+{
+  "tm3_bytes": 199936,
+  "scr_bytes": 255936,
+  "combined_bytes": 455872,
+  "pl00_budget_bytes": 470656,
+  "spare_bytes": 14784,
+  "exported_tris": 3271,
+  "roundtrip_tris": 3271,
+  "strip_verts": 7083,
+  "roundtrip_bad_winding": 0,
+  "min_y_ps2": -0.0017874412005767226,
+  "max_y_ps2": 1.8839892148971558,
+  "tex0_256_rmse": 2.6948435204914767,
+  "tex1_256_rmse": 3.3362043096854155
+}

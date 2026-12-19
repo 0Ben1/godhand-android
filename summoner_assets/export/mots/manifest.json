@@ -1,0 +1,897 @@
+{
+  "count": 89,
+  "total_bytes": 484288,
+  "max_err": 0.00901,
+  "mots": [
+    {
+      "name": "sq1_claw_slash_l",
+      "pl00_slot": 55,
+      "priority": "P0",
+      "frames": 22,
+      "flags": 0,
+      "bytes": 3520,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00459
+    },
+    {
+      "name": "sq2_hellseal_palm_r",
+      "pl00_slot": 32,
+      "priority": "P0",
+      "frames": 24,
+      "flags": 0,
+      "bytes": 3968,
+      "tracks": 84,
+      "roundtrip_max_err": 0.0041
+    },
+    {
+      "name": "sq3_obsidian_backfist",
+      "pl00_slot": 59,
+      "priority": "P0",
+      "frames": 28,
+      "flags": 0,
+      "bytes": 3776,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00521
+    },
+    {
+      "name": "sq4_abyssal_launcher",
+      "pl00_slot": 251,
+      "priority": "P0",
+      "frames": 30,
+      "flags": 0,
+      "bytes": 4672,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00414
+    },
+    {
+      "name": "sq5_five_seal_flurry",
+      "pl00_slot": 535,
+      "priority": "P0",
+      "frames": 40,
+      "flags": 0,
+      "bytes": 5440,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00638
+    },
+    {
+      "name": "sq6_soul_breaker",
+      "pl00_slot": 380,
+      "priority": "P0",
+      "frames": 36,
+      "flags": 0,
+      "bytes": 4160,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00555
+    },
+    {
+      "name": "tri_guard_shatter",
+      "pl00_slot": 36,
+      "priority": "P0",
+      "frames": 30,
+      "flags": 0,
+      "bytes": 3584,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00677
+    },
+    {
+      "name": "x_shadow_crescent_kick",
+      "pl00_slot": 67,
+      "priority": "P0",
+      "frames": 28,
+      "flags": 0,
+      "bytes": 4032,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00484
+    },
+    {
+      "name": "dn_sq_underworld_rip",
+      "pl00_slot": 40,
+      "priority": "P0",
+      "frames": 34,
+      "flags": 0,
+      "bytes": 4416,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00612
+    },
+    {
+      "name": "dn_tri_hellgate_blast",
+      "pl00_slot": 44,
+      "priority": "P0",
+      "frames": 46,
+      "flags": 0,
+      "bytes": 4224,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00592
+    },
+    {
+      "name": "dn_x_shadow_sweep",
+      "pl00_slot": 348,
+      "priority": "P0",
+      "frames": 34,
+      "flags": 0,
+      "bytes": 4224,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00489
+    },
+    {
+      "name": "up_tri_abyssal_meteor",
+      "pl00_slot": 0,
+      "priority": "P0",
+      "frames": 32,
+      "flags": 0,
+      "bytes": 4032,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00447
+    },
+    {
+      "name": "up_x_soul_lance",
+      "pl00_slot": 0,
+      "priority": "P0",
+      "frames": 28,
+      "flags": 0,
+      "bytes": 4096,
+      "tracks": 84,
+      "roundtrip_max_err": 0.004
+    },
+    {
+      "name": "dash_sq_phantom_lunge",
+      "pl00_slot": 523,
+      "priority": "P1",
+      "frames": 38,
+      "flags": 0,
+      "bytes": 3904,
+      "tracks": 83,
+      "roundtrip_max_err": 0.00463
+    },
+    {
+      "name": "dash_tri_demon_reap",
+      "pl00_slot": 390,
+      "priority": "P1",
+      "frames": 52,
+      "flags": 0,
+      "bytes": 4416,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00492
+    },
+    {
+      "name": "dash_x_shadow_slide",
+      "pl00_slot": 525,
+      "priority": "P1",
+      "frames": 33,
+      "flags": 0,
+      "bytes": 4160,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00436
+    },
+    {
+      "name": "open_o_113",
+      "pl00_slot": 113,
+      "priority": "P0",
+      "frames": 59,
+      "flags": 0,
+      "bytes": 3840,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00446
+    },
+    {
+      "name": "dn_o_104",
+      "pl00_slot": 104,
+      "priority": "P0",
+      "frames": 75,
+      "flags": 0,
+      "bytes": 4736,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00501
+    },
+    {
+      "name": "stomp_119",
+      "pl00_slot": 119,
+      "priority": "P0",
+      "frames": 23,
+      "flags": 0,
+      "bytes": 3520,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00455
+    },
+    {
+      "name": "stomp_121",
+      "pl00_slot": 121,
+      "priority": "P0",
+      "frames": 21,
+      "flags": 1,
+      "bytes": 4096,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00385
+    },
+    {
+      "name": "stomp_128",
+      "pl00_slot": 128,
+      "priority": "P0",
+      "frames": 32,
+      "flags": 0,
+      "bytes": 2944,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00409
+    },
+    {
+      "name": "dodge_slip_r_13",
+      "pl00_slot": 13,
+      "priority": "P0",
+      "frames": 16,
+      "flags": 0,
+      "bytes": 3072,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00428
+    },
+    {
+      "name": "dodge_slip_l_15",
+      "pl00_slot": 15,
+      "priority": "P0",
+      "frames": 16,
+      "flags": 0,
+      "bytes": 2944,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00394
+    },
+    {
+      "name": "dodge_duck_17",
+      "pl00_slot": 17,
+      "priority": "P0",
+      "frames": 16,
+      "flags": 0,
+      "bytes": 2752,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00529
+    },
+    {
+      "name": "dodge_weave_158",
+      "pl00_slot": 158,
+      "priority": "P0",
+      "frames": 15,
+      "flags": 0,
+      "bytes": 2944,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00395
+    },
+    {
+      "name": "dodge_back_19",
+      "pl00_slot": 19,
+      "priority": "P0",
+      "frames": 22,
+      "flags": 0,
+      "bytes": 3712,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00464
+    },
+    {
+      "name": "summon_chant",
+      "pl00_slot": 0,
+      "priority": "P0",
+      "frames": 28,
+      "flags": 0,
+      "bytes": 3712,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00511
+    },
+    {
+      "name": "unleash_on_3",
+      "pl00_slot": 3,
+      "priority": "P2",
+      "frames": 90,
+      "flags": 0,
+      "bytes": 6528,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00549
+    },
+    {
+      "name": "unleash_off_5",
+      "pl00_slot": 5,
+      "priority": "P2",
+      "frames": 49,
+      "flags": 0,
+      "bytes": 2112,
+      "tracks": 78,
+      "roundtrip_max_err": 0.00388
+    },
+    {
+      "name": "idle_09",
+      "pl00_slot": 9,
+      "priority": "P0",
+      "frames": 61,
+      "flags": 1,
+      "bytes": 2176,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00373
+    },
+    {
+      "name": "idle_11",
+      "pl00_slot": 11,
+      "priority": "P0",
+      "frames": 65,
+      "flags": 1,
+      "bytes": 2688,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00443
+    },
+    {
+      "name": "idle_fidget_167",
+      "pl00_slot": 167,
+      "priority": "P1",
+      "frames": 48,
+      "flags": 0,
+      "bytes": 2368,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00383
+    },
+    {
+      "name": "idle_fidget_169",
+      "pl00_slot": 169,
+      "priority": "P1",
+      "frames": 47,
+      "flags": 0,
+      "bytes": 2368,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00488
+    },
+    {
+      "name": "idle_fidget_171",
+      "pl00_slot": 171,
+      "priority": "P1",
+      "frames": 48,
+      "flags": 0,
+      "bytes": 2240,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00465
+    },
+    {
+      "name": "idle_fidget_173",
+      "pl00_slot": 173,
+      "priority": "P1",
+      "frames": 46,
+      "flags": 0,
+      "bytes": 1856,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00367
+    },
+    {
+      "name": "walk_21",
+      "pl00_slot": 21,
+      "priority": "P0",
+      "frames": 57,
+      "flags": 1,
+      "bytes": 6528,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00708
+    },
+    {
+      "name": "walk_back_23",
+      "pl00_slot": 23,
+      "priority": "P0",
+      "frames": 43,
+      "flags": 1,
+      "bytes": 5888,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00497
+    },
+    {
+      "name": "run_25",
+      "pl00_slot": 25,
+      "priority": "P0",
+      "frames": 14,
+      "flags": 1,
+      "bytes": 3968,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00497
+    },
+    {
+      "name": "run_unl_428",
+      "pl00_slot": 428,
+      "priority": "P0",
+      "frames": 14,
+      "flags": 1,
+      "bytes": 3968,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00497
+    },
+    {
+      "name": "pummel_start_422",
+      "pl00_slot": 422,
+      "priority": "P1",
+      "frames": 21,
+      "flags": 0,
+      "bytes": 3648,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00402
+    },
+    {
+      "name": "pummel_loop_424",
+      "pl00_slot": 424,
+      "priority": "P1",
+      "frames": 61,
+      "flags": 1,
+      "bytes": 7296,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00574
+    },
+    {
+      "name": "pummel_fin_426",
+      "pl00_slot": 426,
+      "priority": "P1",
+      "frames": 74,
+      "flags": 0,
+      "bytes": 5248,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00691
+    },
+    {
+      "name": "spank_start_511",
+      "pl00_slot": 511,
+      "priority": "P1",
+      "frames": 35,
+      "flags": 0,
+      "bytes": 5376,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00432
+    },
+    {
+      "name": "spank_loop_513",
+      "pl00_slot": 513,
+      "priority": "P1",
+      "frames": 51,
+      "flags": 1,
+      "bytes": 5504,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00488
+    },
+    {
+      "name": "spank_fin_515",
+      "pl00_slot": 515,
+      "priority": "P1",
+      "frames": 90,
+      "flags": 0,
+      "bytes": 5440,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00549
+    },
+    {
+      "name": "circle_suplex",
+      "pl00_slot": 0,
+      "priority": "P1",
+      "frames": 56,
+      "flags": 0,
+      "bytes": 7104,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00624
+    },
+    {
+      "name": "circle_knee",
+      "pl00_slot": 0,
+      "priority": "P1",
+      "frames": 44,
+      "flags": 0,
+      "bytes": 4288,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00506
+    },
+    {
+      "name": "circle_slam",
+      "pl00_slot": 0,
+      "priority": "P1",
+      "frames": 52,
+      "flags": 0,
+      "bytes": 4608,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00531
+    },
+    {
+      "name": "fin_suplex_555",
+      "pl00_slot": 555,
+      "priority": "P1",
+      "frames": 101,
+      "flags": 0,
+      "bytes": 8128,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00476
+    },
+    {
+      "name": "fin_banish_557",
+      "pl00_slot": 557,
+      "priority": "P1",
+      "frames": 64,
+      "flags": 0,
+      "bytes": 3840,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00484
+    },
+    {
+      "name": "fin_spin_565",
+      "pl00_slot": 565,
+      "priority": "P1",
+      "frames": 101,
+      "flags": 0,
+      "bytes": 4992,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00641
+    },
+    {
+      "name": "fin_qte_mash_569",
+      "pl00_slot": 569,
+      "priority": "P1",
+      "frames": 51,
+      "flags": 1,
+      "bytes": 3648,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00439
+    },
+    {
+      "name": "fin_exec_596",
+      "pl00_slot": 596,
+      "priority": "P1",
+      "frames": 94,
+      "flags": 0,
+      "bytes": 4224,
+      "tracks": 84,
+      "roundtrip_max_err": 0.0066
+    },
+    {
+      "name": "taunt_139",
+      "pl00_slot": 139,
+      "priority": "P0",
+      "frames": 59,
+      "flags": 0,
+      "bytes": 2944,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00427
+    },
+    {
+      "name": "taunt_551",
+      "pl00_slot": 551,
+      "priority": "P0",
+      "frames": 54,
+      "flags": 0,
+      "bytes": 3136,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00502
+    },
+    {
+      "name": "flinch_79",
+      "pl00_slot": 79,
+      "priority": "P0",
+      "frames": 12,
+      "flags": 0,
+      "bytes": 2496,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00362
+    },
+    {
+      "name": "flinch_310",
+      "pl00_slot": 310,
+      "priority": "P0",
+      "frames": 14,
+      "flags": 0,
+      "bytes": 2944,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00413
+    },
+    {
+      "name": "flinch_312",
+      "pl00_slot": 312,
+      "priority": "P0",
+      "frames": 14,
+      "flags": 0,
+      "bytes": 3008,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00413
+    },
+    {
+      "name": "stun_294",
+      "pl00_slot": 294,
+      "priority": "P0",
+      "frames": 82,
+      "flags": 1,
+      "bytes": 1920,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00399
+    },
+    {
+      "name": "kd_81",
+      "pl00_slot": 81,
+      "priority": "P0",
+      "frames": 74,
+      "flags": 0,
+      "bytes": 16960,
+      "tracks": 86,
+      "roundtrip_max_err": 0.00776
+    },
+    {
+      "name": "kd_83",
+      "pl00_slot": 83,
+      "priority": "P0",
+      "frames": 79,
+      "flags": 0,
+      "bytes": 16512,
+      "tracks": 86,
+      "roundtrip_max_err": 0.00901
+    },
+    {
+      "name": "getup_85",
+      "pl00_slot": 85,
+      "priority": "P0",
+      "frames": 49,
+      "flags": 0,
+      "bytes": 13504,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00705
+    },
+    {
+      "name": "getup_88",
+      "pl00_slot": 88,
+      "priority": "P0",
+      "frames": 59,
+      "flags": 0,
+      "bytes": 14464,
+      "tracks": 83,
+      "roundtrip_max_err": 0.00663
+    },
+    {
+      "name": "ko_90",
+      "pl00_slot": 90,
+      "priority": "P0",
+      "frames": 141,
+      "flags": 0,
+      "bytes": 3648,
+      "tracks": 84,
+      "roundtrip_max_err": 0.00542
+    },
+    {
+      "name": "rl_52_abyssal_rise",
+      "pl00_slot": 52,
+      "priority": "P1",
+      "frames": 60,
+      "flags": 2,
+      "bytes": 7360,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00525
+    },
+    {
+      "name": "rl_49_hell_seal_nova",
+      "pl00_slot": 49,
+      "priority": "P1",
+      "frames": 94,
+      "flags": 2,
+      "bytes": 6592,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00568
+    },
+    {
+      "name": "rl_102_hell_gate",
+      "pl00_slot": 102,
+      "priority": "P1",
+      "frames": 161,
+      "flags": 2,
+      "bytes": 8960,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00816
+    },
+    {
+      "name": "rl_388_phantom_blitz",
+      "pl00_slot": 388,
+      "priority": "P1",
+      "frames": 223,
+      "flags": 2,
+      "bytes": 10496,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00758
+    },
+    {
+      "name": "rl_111_shadow_reap",
+      "pl00_slot": 111,
+      "priority": "P1",
+      "frames": 121,
+      "flags": 2,
+      "bytes": 7616,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00614
+    },
+    {
+      "name": "rl_130_hell_stomp",
+      "pl00_slot": 130,
+      "priority": "P1",
+      "frames": 96,
+      "flags": 2,
+      "bytes": 8576,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00661
+    },
+    {
+      "name": "rl_7_red_brute_rise",
+      "pl00_slot": 7,
+      "priority": "P1",
+      "frames": 176,
+      "flags": 2,
+      "bytes": 8704,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00678
+    },
+    {
+      "name": "rl_539_cursed_orb",
+      "pl00_slot": 539,
+      "priority": "P1",
+      "frames": 273,
+      "flags": 2,
+      "bytes": 9728,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00671
+    },
+    {
+      "name": "rl_133_hex_backhand",
+      "pl00_slot": 133,
+      "priority": "P1",
+      "frames": 54,
+      "flags": 2,
+      "bytes": 4352,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00728
+    },
+    {
+      "name": "rl_175_soul_shredder",
+      "pl00_slot": 175,
+      "priority": "P1",
+      "frames": 241,
+      "flags": 2,
+      "bytes": 20416,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00728
+    },
+    {
+      "name": "rl_296_crimson_cleave",
+      "pl00_slot": 296,
+      "priority": "P1",
+      "frames": 71,
+      "flags": 2,
+      "bytes": 4672,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00515
+    },
+    {
+      "name": "rl_275_abyssal_scream",
+      "pl00_slot": 275,
+      "priority": "P1",
+      "frames": 104,
+      "flags": 2,
+      "bytes": 5632,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00624
+    },
+    {
+      "name": "rl_196_phantom_leap",
+      "pl00_slot": 196,
+      "priority": "P1",
+      "frames": 52,
+      "flags": 2,
+      "bytes": 7360,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00504
+    },
+    {
+      "name": "rl_507_dark_waltz",
+      "pl00_slot": 507,
+      "priority": "P1",
+      "frames": 121,
+      "flags": 2,
+      "bytes": 7872,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00674
+    },
+    {
+      "name": "rl_509_cursed_flurry",
+      "pl00_slot": 509,
+      "priority": "P1",
+      "frames": 104,
+      "flags": 2,
+      "bytes": 7680,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00631
+    },
+    {
+      "name": "rl_517_reaper_chop",
+      "pl00_slot": 517,
+      "priority": "P1",
+      "frames": 141,
+      "flags": 2,
+      "bytes": 8384,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00654
+    },
+    {
+      "name": "rl_519_demon_charge",
+      "pl00_slot": 519,
+      "priority": "P1",
+      "frames": 141,
+      "flags": 2,
+      "bytes": 7936,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00808
+    },
+    {
+      "name": "rl_521_shadow_vortex",
+      "pl00_slot": 521,
+      "priority": "P1",
+      "frames": 67,
+      "flags": 2,
+      "bytes": 7168,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00552
+    },
+    {
+      "name": "rl_386_death_seal_palm",
+      "pl00_slot": 386,
+      "priority": "P1",
+      "frames": 100,
+      "flags": 2,
+      "bytes": 4608,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00625
+    },
+    {
+      "name": "rl_553_soul_tether",
+      "pl00_slot": 553,
+      "priority": "P1",
+      "frames": 103,
+      "flags": 2,
+      "bytes": 5696,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00494
+    },
+    {
+      "name": "rl_27_demon_pact",
+      "pl00_slot": 27,
+      "priority": "P1",
+      "frames": 45,
+      "flags": 2,
+      "bytes": 4288,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00718
+    },
+    {
+      "name": "rl_164_soul_harvest",
+      "pl00_slot": 164,
+      "priority": "P1",
+      "frames": 59,
+      "flags": 2,
+      "bytes": 5440,
+      "tracks": 85,
+      "roundtrip_max_err": 0.005
+    },
+    {
+      "name": "rl_135_cursed_omen_up",
+      "pl00_slot": 135,
+      "priority": "P1",
+      "frames": 41,
+      "flags": 2,
+      "bytes": 2560,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00543
+    },
+    {
+      "name": "rl_223_cursed_omen_bonk",
+      "pl00_slot": 223,
+      "priority": "P1",
+      "frames": 55,
+      "flags": 2,
+      "bytes": 3072,
+      "tracks": 86,
+      "roundtrip_max_err": 0.00599
+    },
+    {
+      "name": "rl_384_dark_plea",
+      "pl00_slot": 384,
+      "priority": "P1",
+      "frames": 188,
+      "flags": 2,
+      "bytes": 6656,
+      "tracks": 85,
+      "roundtrip_max_err": 0.00641
+    }
+  ]
+}
